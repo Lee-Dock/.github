@@ -3,7 +3,7 @@
 </p>
 
 <h2 align="center">Lee Dock</h2>
-<p align="center">A macOS-style Liquid Glass dock and the Lee app suite for Windows 11<br>
+<p align="center">A macOS-inspired dock with its own design, plus the Lee app suite for Windows 11<br>
 <sub>Lightweight · Instant to open · No background bloat</sub></p>
 
 <p align="center">
